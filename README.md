@@ -1,2 +1,2 @@
 # homelab-infrastructure
-Коллекция AI агентов
+Коллекция AI агентов 
