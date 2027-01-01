@@ -3,7 +3,7 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: ['main']
-    paths: ['frontend/**']   # деплой только при изменениях во frontend
+    paths: ['frontend/**', '.github/workflows/deploy-frontend.yml']   # деплой только из этих двух мест
 
 permissions:
   contents: read
